@@ -1,0 +1,33 @@
+# Mevcut dosyayı sil
+rm db.json
+
+# Yeni dosyayı oluştur ve içeriği ekle
+cat > db.json << 'EOF'
+{
+  "categories": [
+    { "id": 1, "name": "Elektronik" },
+    { "id": 2, "name": "Kozmetik" },
+    { "id": 3, "name": "Giyim" },
+    { "id": 4, "name": "Ev Eşyaları" }
+  ],
+  "products": [
+    { "id": 1, "categoryId": 1, "name": "iPhone 15", "price": 45000, "description": "Son model akıllı telefon" },
+    { "id": 2, "categoryId": 1, "name": "MacBook Air", "price": 35000, "description": "Hafif ve güçlü laptop" },
+    { "id": 3, "categoryId": 1, "name": "iPad", "price": 25000, "description": "Tablet bilgisayar" },
+    { "id": 4, "categoryId": 1, "name": "AirPods", "price": 8000, "description": "Kablosuz kulaklık" },
+    { "id": 5, "categoryId": 2, "name": "Nemlendirici Krem", "price": 185, "description": "Gece bakım kremi" },
+    { "id": 6, "categoryId": 2, "name": "Ruj", "price": 120, "description": "Mat finish ruj" },
+    { "id": 7, "categoryId": 2, "name": "Güneş Kremi", "price": 150, "description": "SPF 50 güneş koruma" },
+    { "id": 8, "categoryId": 2, "name": "Parfüm", "price": 380, "description": "Kadın parfümü 50ml" },
+    { "id": 9, "categoryId": 3, "name": "T-Shirt", "price": 150, "description": "Pamuklu tişört" },
+    { "id": 10, "categoryId": 3, "name": "Kot Pantolon", "price": 350, "description": "Slim fit jean" },
+    { "id": 11, "categoryId": 3, "name": "Elbise", "price": 280, "description": "Günlük elbise" },
+    { "id": 12, "categoryId": 3, "name": "Gömlek", "price": 220, "description": "Erkek gömleği" },
+    { "id": 13, "categoryId": 4, "name": "Kahve Makinesi", "price": 1200, "description": "Otomatik kahve makinesi" },
+    { "id": 14, "categoryId": 4, "name": "Masa Lambası", "price": 250, "description": "LED masa lambası" },
+    { "id": 15, "categoryId": 4, "name": "Vazo", "price": 180, "description": "Dekoratif vazo" },
+    { "id": 16, "categoryId": 4, "name": "Yemek Takımı", "price": 450, "description": "6 kişilik yemek takımı" }
+  ]
+}
+EOF
+{}

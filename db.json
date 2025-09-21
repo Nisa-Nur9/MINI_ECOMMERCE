@@ -1,0 +1,331 @@
+{
+  "categories": [
+    { "id": 1, "name": "Elektronik" },
+    { "id": 2, "name": "Kozmetik" },
+    { "id": 3, "name": "Giyim" },
+    { "id": 4, "name": "Ev Eşyaları" },
+    { "id": 5, "name": "Spor" }
+  ],
+  "products": [
+    { 
+      "id": 1, 
+      "categoryId": 1, 
+      "name": "iPhone 15 Pro", 
+      "price": 52000, 
+      "description": "Titanyum kasalı premium akıllı telefon",
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 2, 
+      "categoryId": 1, 
+      "name": "MacBook Air M3", 
+      "price": 38000, 
+      "description": "15 inç ekranlı hafif laptop",
+      "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 3, 
+      "categoryId": 1, 
+      "name": "iPad Pro", 
+      "price": 32000, 
+      "description": "M2 çipli profesyonel tablet",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 4, 
+      "categoryId": 1, 
+      "name": "AirPods Pro", 
+      "price": 9500, 
+      "description": "Gürültü engellemeli kablosuz kulaklık",
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 5, 
+      "categoryId": 1, 
+      "name": "Apple Watch", 
+      "price": 15000, 
+      "description": "Sağlık takip özellikli akıllı saat",
+      "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 6, 
+      "categoryId": 1, 
+      "name": "Samsung Galaxy S24", 
+      "price": 45000, 
+      "description": "AI destekli Android telefon",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 7, 
+      "categoryId": 1, 
+      "name": "Gaming Laptop", 
+      "price": 65000, 
+      "description": "RTX 4060 ekran kartlı oyun laptopü",
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 8, 
+      "categoryId": 1, 
+      "name": "PlayStation 5", 
+      "price": 28000, 
+      "description": "Sony'nin yeni nesil oyun konsolu",
+      "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 9, 
+      "categoryId": 2, 
+      "name": "Nemlendirici Krem", 
+      "price": 185, 
+      "description": "Hyalüronik asitli gece kremi",
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y3JlYW18ZW58MHx8MHx8fDA%3D"
+    },
+    { 
+      "id": 10, 
+      "categoryId": 2, 
+      "name": "Mat Ruj", 
+      "price": 120, 
+      "description": "Uzun süre kalıcı mat ruj",
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 11, 
+      "categoryId": 2, 
+      "name": "Güneş Kremi", 
+      "price": 150, 
+      "description": "SPF 50 yüz için güneş koruma",
+      "image": "https://images.unsplash.com/photo-1521223344201-d169129f7b7d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3VuJTIwY3JlYW18ZW58MHx8MHx8fDA%3D"
+    },
+    { 
+      "id": 12, 
+      "categoryId": 2, 
+      "name": "Parfüm", 
+      "price": 380, 
+      "description": "Kadın parfümü 100ml şişe",
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 13, 
+      "categoryId": 2, 
+      "name": "Makyaj Fırça Seti", 
+      "price": 250, 
+      "description": "12 parça profesyonel fırça",
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 14, 
+      "categoryId": 2, 
+      "name": "Serum", 
+      "price": 295, 
+      "description": "Vitamin C serum anti-aging",
+      "image": "https://images.unsplash.com/photo-1627811015433-368c148f6c3c?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8c2VydW18ZW58MHx8MHx8fDA%3D"
+    },
+    { 
+      "id": 15, 
+      "categoryId": 2, 
+      "name": "Fondöten", 
+      "price": 165, 
+      "description": "Full coverage liquid foundation",
+      "image": "https://media.istockphoto.com/id/1316141898/photo/fondoten.webp?a=1&b=1&s=612x612&w=0&k=20&c=Eo1tjt1LS5E-DTseLCHxAF3dTys-n693CfMHHflSAbY="
+    },
+    { 
+      "id": 16, 
+      "categoryId": 2, 
+      "name": "Maskara", 
+      "price": 95, 
+      "description": "Waterproof hacim veren maskara",
+      "image": "https://plus.unsplash.com/premium_photo-1678377960301-e59908884005?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWFza2FyYXxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    { 
+      "id": 17, 
+      "categoryId": 3, 
+      "name": "Oversize T-Shirt", 
+      "price": 150, 
+      "description": "100% pamuk unisex tişört",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 18, 
+      "categoryId": 3, 
+      "name": "Slim Fit Kot", 
+      "price": 350, 
+      "description": "Stretchli erkek kot pantolon",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 19, 
+      "categoryId": 3, 
+      "name": "Yazlık Elbise", 
+      "price": 280, 
+      "description": "Çiçek desenli midi elbise",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 20, 
+      "categoryId": 3, 
+      "name": "Erkek Gömlek", 
+      "price": 220, 
+      "description": "Slim fit beyaz gömlek",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 21, 
+      "categoryId": 3, 
+      "name": "Sneaker", 
+      "price": 650, 
+      "description": "Beyaz deri spor ayakkabı",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 22, 
+      "categoryId": 3, 
+      "name": "Hoodie", 
+      "price": 320, 
+      "description": "Kapüşonlu kalın sweatshirt",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 23, 
+      "categoryId": 3, 
+      "name": "Jean Ceket", 
+      "price": 425, 
+      "description": "Vintage tarzı denim ceket",
+      "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 24, 
+      "categoryId": 3, 
+      "name": "Etek", 
+      "price": 195, 
+      "description": "Yüksek bel mini etek",
+      "image": "https://media.istockphoto.com/id/2182339543/photo/kargo-etek.webp?a=1&b=1&s=612x612&w=0&k=20&c=RI3nC7szqjZEVIfea1xGe-FohIrVA6xyaL99p0WmXKk="
+    },
+    { 
+      "id": 25, 
+      "categoryId": 4, 
+      "name": "Kahve Makinesi", 
+      "price": 1200, 
+      "description": "Tam otomatik espresso makinesi",
+      "image": "https://media.istockphoto.com/id/1427570071/photo/modern-electric-espresso-machine-making-coffee-with-milk-on-white-marble-countertop-in-kitchen.webp?a=1&b=1&s=612x612&w=0&k=20&c=BY4-9UOfAz_B5CbQGuRtR4kASrfaiSiW3BtUc7oyhQ8="
+    },
+    { 
+      "id": 26, 
+      "categoryId": 4, 
+      "name": "LED Masa Lambası", 
+      "price": 250, 
+      "description": "Dokunmatik dimmerli çalışma lambası",
+      "image": "https://images.unsplash.com/photo-1600244887723-604575b7864e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fG1hc2ElMjBsYW1iYXMlQzQlQjF8ZW58MHx8MHx8fDA%3D"
+    },
+    { 
+      "id": 27, 
+      "categoryId": 4, 
+      "name": "Dekoratif Vazo", 
+      "price": 180, 
+      "description": "El yapımı seramik vazo 30cm",
+      "image": "https://plus.unsplash.com/premium_photo-1724094573983-39b59fb01772?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8dmF6b3xlbnwwfHwwfHx8MA%3D%3D"
+    },
+    { 
+      "id": 28, 
+      "categoryId": 4, 
+      "name": "Yemek Takımı", 
+      "price": 450, 
+      "description": "6 kişilik porselen yemek seti",
+      "image": "https://plus.unsplash.com/premium_photo-1681751857807-af7059f247cd?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZGlubmVyd2FyZXxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    { 
+      "id": 29, 
+      "categoryId": 4, 
+      "name": "Battaniye", 
+      "price": 320, 
+      "description": "Yumuşak polar çift kişilik battaniye",
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 30, 
+      "categoryId": 4, 
+      "name": "Duvar Saati", 
+      "price": 185, 
+      "description": "Modern tasarım sessiz duvar saati",
+      "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 31, 
+      "categoryId": 4, 
+      "name": "Halı", 
+      "price": 750, 
+      "description": "200x300 cm desenli salon halısı",
+      "image": "https://images.unsplash.com/photo-1717744256898-365aa8b8454c?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGhhbCVDNCVCMXxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    { 
+      "id": 32, 
+      "categoryId": 4, 
+      "name": "Perde", 
+      "price": 280, 
+      "description": "Blackout güneşlik perde 2m",
+      "image": "https://plus.unsplash.com/premium_photo-1668073437337-5734dc7ef812?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y3VydGFpbnxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    { 
+      "id": 33, 
+      "categoryId": 5, 
+      "name": "Koşu Ayakkabısı", 
+      "price": 580, 
+      "description": "Nefes alabilir mesh koşu ayakkabısı",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 34, 
+      "categoryId": 5, 
+      "name": "Yoga Matı", 
+      "price": 120, 
+      "description": "6mm kalınlık kaymaz yoga matı",
+      "image": "https://media.istockphoto.com/id/1380370184/photo/close-up-of-yogi-womans-hands-rolling-up-a-yoga-mat-at-home-hands-rolling-yoga-mat.webp?a=1&b=1&s=612x612&w=0&k=20&c=Cu6NieYlM-UAk-UDvvIh7MU20RTi_2CN3aCL7WGPwNM="
+    },
+    { 
+      "id": 35, 
+      "categoryId": 5, 
+      "name": "Dambıl Seti", 
+      "price": 350, 
+      "description": "2-20kg ayarlanabilir dambıl",
+      "image": "https://media.istockphoto.com/id/1363369948/photo/female-workout-equipment-isolated-on-white.webp?a=1&b=1&s=612x612&w=0&k=20&c=kGTOGWCKP5YVV2tnjaCNLj_RZ5vj2WPTz15NV-UjLck="
+    },
+    { 
+      "id": 36, 
+      "categoryId": 5, 
+      "name": "Spor Çantası", 
+      "price": 195, 
+      "description": "Su geçirmez gym çantası",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 37, 
+      "categoryId": 5, 
+      "name": "Protein Tozu", 
+      "price": 285, 
+      "description": "Whey protein 1kg çikolata",
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 38, 
+      "categoryId": 5, 
+      "name": "Basketbol Topu", 
+      "price": 165, 
+      "description": "Resmi boyut deri basketbol topu",
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&h=400&fit=crop&crop=center"
+    },
+    { 
+      "id": 39, 
+      "categoryId": 5, 
+      "name": "Tenis Raketi", 
+      "price": 450, 
+      "description": "Karbon fiber profesyonel raket",
+      "image": "https://media.istockphoto.com/id/178479911/photo/tennis-racket-black-and-white-style.webp?a=1&b=1&s=612x612&w=0&k=20&c=IRAUqwRcfWtg-z0EIsaoxhvH5NNYrqvKJCD5LZZ2vWc="
+    },
+    { 
+      "id": 40, 
+      "categoryId": 5, 
+      "name": "Bisiklet", 
+      "price": 2800, 
+      "description": "26 jant dağ bisikleti",
+      "image": "https://images.unsplash.com/photo-1601053505387-8344222b0040?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGRhJUM0JTlGJTIwYmlzaWtsZXR8ZW58MHx8MHx8fDA%3D"
+    }
+  ]
+}
